@@ -5,6 +5,9 @@ allowBuilds:
   msgpackr-extract: true
 minimumReleaseAgeExclude:
   - dependabot-agent
+updateConfig:
+  ignoreDependencies:
+    - typescript
 overrides:
   '@angular/router': '>=22.2.1 <23'
   '@hono/node-server': '>=2.0.5 <3'
